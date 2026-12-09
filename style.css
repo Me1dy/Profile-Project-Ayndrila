@@ -6,7 +6,7 @@ body {
   margin: 0;
   font-family: 'Montserrat', Arial, sans-serif;
   background-image: url('download.jpg');
-  color: #633f5b;
+  color: #461d32;
   background-repeat: repeat;
   background-attachment: fixed;
 
@@ -17,7 +17,7 @@ body {
    PAGE LAYOUT
 ========================= */
 .home-card {
-  
+  max-width: 850px;
   margin: 2em auto;
   padding: 1em;
 }
@@ -37,6 +37,7 @@ body {
 /* =========================
    BIO SECTION
 ========================= */
+
 .bio {
   display: flex;
   flex-direction: column;
@@ -62,21 +63,42 @@ body {
   color: #ffbcd5;
 }
 
-.button2 {
-  background-color: rgb(140, 91, 120);
-  padding: 10px;
-  width: 150px;
- 
+
+
+
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
 }
-.button2 a {
-   color: #c982af;
-  text-decoration: none;
-  font-weight: bolder;
-  transition: 0.6s;
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  transition: 0.5s;
 }
-.button2 a:hover {
-  color: #7e6651;
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+  transform: scaleX(0.9);
+  transform: scaleY(0.9);
 }
+
+div.gallery-item img {
+  width: 200px;
+  height: 200px;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+
+
+
 
 /* =========================
    PROJECT LAYOUT
@@ -98,14 +120,14 @@ body {
 
 .reflection {
   flex: 1;
-  background-color: rgba(246,226,179, 0.04);
+  background-color: rgb(255, 204, 204, 0.04);
   padding: 1em;
   border-radius: 8px;
 }
 
 .reflection h3 {
   margin-top: 0;
-  color: #fdaeae;
+  color: #4f273f;
 }
 
 .reflection p {
