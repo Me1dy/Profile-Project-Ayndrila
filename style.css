@@ -145,8 +145,8 @@ div.item div.desc {
   bottom: 0;
   left: 0;
   right: 0;
-  height: auto;
-  width: auto;
+  height: 200px;
+  width: 200px;
   opacity: 0;
   transition: .9s ease;
   background-color: #d695be;
