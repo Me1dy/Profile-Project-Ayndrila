@@ -250,7 +250,8 @@ div.item div.desc {
 
 .contact a {
   text-decoration: none;
-  color: #75244fee
+  color: #75244fee;
+  transition: 0.7s;
 }
 .contact {
   padding-top: 10px;
@@ -260,6 +261,10 @@ div.item div.desc {
   background-color: rgb(214, 149, 190, 0.8);
   border: 6px double #764760;
   border-radius: 20px;
+
+}
+.contact a:hover {
+  color: #804e66;
 }
 /* =========================
    FOOTER
