@@ -199,8 +199,18 @@ div.item div.desc {
 
 
 .buttonss {
-  align-content: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
 }
+
+.lists {
+  padding: 2px;
+  top: 4px;
+  bottom: 4px;
+}
+
 
 /* =========================
    LINKS / ICONS
@@ -228,6 +238,29 @@ div.item div.desc {
   object-fit: cover;
 }
 
+.hh{
+  align-self: center;
+}
+.infor {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+
+.contact a {
+  text-decoration: none;
+  color: #75244fee
+}
+.contact {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: rgb(214, 149, 190, 0.8);
+  border: 6px double #764760;
+  border-radius: 20px;
+}
 /* =========================
    FOOTER
 ========================= */
